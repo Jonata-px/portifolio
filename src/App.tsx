@@ -38,6 +38,7 @@ import AppUpdatePage from "./pages/AppUpdate";
 import AppPublishPage from "./pages/AppPublish";
 import Seo from "./components/Seo";
 import SolvyPrivacidade from "./pages/Solvy/Privacidade";
+import Feedback from "./pages/Feedback";
 
 function App() {
 
@@ -85,6 +86,7 @@ function App() {
           <Route path="/atualizar-app-android" element={<AppUpdatePage />} />
           <Route path="/publicar-app-android-ios" element={<AppPublishPage />} />
           <Route path="/solvy/privacidade" element={<SolvyPrivacidade />} />
+          <Route path="/feedback" element={<Feedback />} />
         </Routes>
       </BrowserRouter>
     </div>

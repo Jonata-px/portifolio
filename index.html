@@ -64,6 +64,12 @@
   /></noscript> -->
   <!-- End Facebook Pixel Code -->
 
+  <!-- Sem anúncios no formulário de feedback dos apps. -->
+  <script>
+    if (location.pathname.indexOf('/feedback') === 0) {
+      (window.adsbygoogle = window.adsbygoogle || []).pauseAdRequests = 1;
+    }
+  </script>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7510263878804149"
     crossorigin="anonymous"></script>
 
