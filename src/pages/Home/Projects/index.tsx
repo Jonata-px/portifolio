@@ -23,6 +23,8 @@ import SwiperCore, {
 
 SwiperCore.use([Autoplay, Pagination, Navigation]);
 
+const playStore = (id: string) => `https://play.google.com/store/apps/details?id=${id}`;
+
 export default function Projects() {
     const [projects, setProjects]: any = useState([]);
     const [selectedSlide, setSelectedSlide] = useState<JSX.Element>();
@@ -89,6 +91,42 @@ export default function Projects() {
                 url: "https://play.google.com/store/apps/details?id=com.jfcoder.ilst",
             },
             {
+                logo: "/feedback-icons/diario-caminhoneiro.webp",
+                name: "Diário do Caminhoneiro",
+                url: "/diario-caminhoneiro",
+                appIcon: true,
+            },
+            {
+                logo: "/feedback-icons/mestre-do-ar.webp",
+                name: "Mestre do Ar",
+                url: playStore("com.jfcoder.mestredoar"),
+                appIcon: true,
+            },
+            {
+                logo: "/feedback-icons/mestre-da-piscina.webp",
+                name: "Mestre da Piscina",
+                url: playStore("com.jfcoder.mestredapiscina"),
+                appIcon: true,
+            },
+            {
+                logo: "/feedback-icons/mestre-da-higienizacao.webp",
+                name: "Mestre da Higienização",
+                url: playStore("com.jfcoder.mestredahigienizacao"),
+                appIcon: true,
+            },
+            {
+                logo: "/feedback-icons/solvy.webp",
+                name: "Solvy - Limpeza de Placa Solar",
+                url: playStore("com.jfcoder.solvy"),
+                appIcon: true,
+            },
+            {
+                logo: "/feedback-icons/professor-particular.webp",
+                name: "Professor Particular",
+                url: playStore("com.jfcoder.professor"),
+                appIcon: true,
+            },
+            {
                 logo: logoEstacaoGinastica,
                 name: "Estação Ginástica",
                 url: "https://play.google.com/store/apps/details?id=br.com.ba.sudesb.estacaoginastica",
@@ -144,7 +182,7 @@ export default function Projects() {
                                 return (
                                     <a target='__blanck' href={Val.url} key={key} onClick={handleClick} >
                                         {Val.logo ?
-                                            <img src={Val.logo} alt={Val.name} title={Val.name} />
+                                            <img src={Val.logo} alt={Val.name} title={Val.name} className={Val.appIcon ? styles.appIcon : undefined} />
                                             : <div title={Val.name}><Val.logoSvg className={styles[Val.name.replace(/ /g, "")]} /></div>
                                         }
 

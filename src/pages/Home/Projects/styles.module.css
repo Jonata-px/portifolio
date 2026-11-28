@@ -38,6 +38,11 @@ section.projects div h2{
     width: 85px;
     height: 85px;
 }
+/* Ícones quadrados dos apps: cantos arredondados como na loja. */
+.projects img.appIcon{
+    border-radius: 18px;
+}
+
 .SolPlaceMonitore{
     background-color:#0003be;
     border-radius: 8px;
