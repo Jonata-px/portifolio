@@ -49,7 +49,8 @@ function App() {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/promotion_game_alert/terms" element={<Terms />} />
-          <Route path="/promotion_game_alert/privacity" element={<Privacity />} />
+          <Route path="/promotion_game_alert/privacity" element={<Privacity lang="pt" />} />
+          <Route path="/promotion_game_alert/privacity/en" element={<Privacity lang="en" />} />
           <Route path="/goalbuilder" element={<GoalBuilder />} />
           <Route path="/targets" element={<GoalBuilder />} />
           <Route path="/goalbuilder/terms" element={<TermsGoalBuilder />} />
