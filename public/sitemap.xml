@@ -508,6 +508,20 @@
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
+
+  <url>
+    <loc>https://jfcoder.com/mestre-da-dedetizacao/privacity</loc>
+    <lastmod>2026-12-02T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+
+  <url>
+    <loc>https://jfcoder.com/mestre-da-dedetizacao/privacity/en</loc>
+    <lastmod>2026-12-02T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
   <url>
     <loc>https://jfcoder.com/promotion_game_alert/privacity</loc>
     <lastmod>2026-12-01T00:00:00+00:00</lastmod>

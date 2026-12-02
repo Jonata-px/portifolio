@@ -34,6 +34,7 @@ import ProfessorParticularPrivacity from "./pages/ProfessorParticular/Privacity"
 import MestreDoArPrivacity from "./pages/MestreDoAr/Privacity";
 import MestreDaPiscinaPrivacity from "./pages/MestreDaPiscina/Privacity";
 import MestreDaHigienizacaoPrivacity from "./pages/MestreDaHigienizacao/Privacity";
+import MestreDaDedetizacaoPrivacity from "./pages/MestreDaDedetizacao/Privacity";
 import AppUpdatePage from "./pages/AppUpdate";
 import AppPublishPage from "./pages/AppPublish";
 import Seo from "./components/Seo";
@@ -84,6 +85,8 @@ function App() {
           <Route path="/mestre-da-piscina/privacity/en" element={<MestreDaPiscinaPrivacity lang="en" />} />
           <Route path="/mestre-da-higienizacao/privacity" element={<MestreDaHigienizacaoPrivacity lang="pt" />} />
           <Route path="/mestre-da-higienizacao/privacity/en" element={<MestreDaHigienizacaoPrivacity lang="en" />} />
+          <Route path="/mestre-da-dedetizacao/privacity" element={<MestreDaDedetizacaoPrivacity lang="pt" />} />
+          <Route path="/mestre-da-dedetizacao/privacity/en" element={<MestreDaDedetizacaoPrivacity lang="en" />} />
           <Route path="/atualizar-app-android" element={<AppUpdatePage />} />
           <Route path="/publicar-app-android-ios" element={<AppPublishPage />} />
           <Route path="/solvy/privacidade" element={<SolvyPrivacidade />} />
