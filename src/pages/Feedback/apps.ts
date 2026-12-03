@@ -13,6 +13,7 @@ export const FEEDBACK_APPS: FeedbackApp[] = [
   { slug: "diario-caminhoneiro", name: "Diário do Caminhoneiro", packageName: "com.jfcoder.diariocaminhoneiro" },
   { slug: "mestre-do-ar", name: "Mestre do Ar", packageName: "com.jfcoder.mestredoar" },
   { slug: "mestre-da-piscina", name: "Mestre da Piscina", packageName: "com.jfcoder.mestredapiscina" },
+  { slug: "mestre-da-dedetizacao", name: "Mestre da Dedetização", packageName: "com.jfcoder.mestredadedetizacao" },
   { slug: "mestre-da-higienizacao", name: "Mestre da Higienização", packageName: "com.jfcoder.mestredahigienizacao" },
   { slug: "solvy", name: "Solvy", packageName: "com.jfcoder.solvy" },
   { slug: "professor-particular", name: "Professor Particular", packageName: "com.jfcoder.professor" },
