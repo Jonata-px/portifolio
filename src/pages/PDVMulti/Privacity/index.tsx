@@ -198,6 +198,18 @@ export default function PDVMultiPrivacity() {
           pessoa a qualquer momento. Evite escrever senhas ou dados de
           terceiros no chamado.
         </p>
+        <p>
+          O aplicativo também pode oferecer a aba "Pergunte à IA", um chat de
+          ajuda para assinantes e para quem está no período de teste. Nele,
+          são enviados à Anthropic a sua pergunta, as mensagens anteriores da
+          mesma conversa, o tipo de aparelho, a versão do app e a função do
+          usuário na empresa. Os dados de vendas, produtos e clientes não são
+          acessados. Números de CPF e CNPJ digitados são ocultados antes do
+          envio. As conversas e avaliações ficam armazenadas por cerca de 90
+          dias, para melhorar o atendimento, e depois são apagadas. As
+          respostas são geradas automaticamente, podem conter erros e podem
+          ser denunciadas na própria tela.
+        </p>
 
         <h2>16. Permissões do aplicativo</h2>
         <p>O app pode solicitar as seguintes permissões, sempre relacionadas a uma função específica:</p>
@@ -225,7 +237,7 @@ export default function PDVMultiPrivacity() {
         <ul>
           <li>Google: Firebase (autenticação, banco de dados, armazenamento, notificações e funções), Analytics, AdMob, Maps e Google Play;</li>
           <li>Stripe: assinaturas fora da Google Play;</li>
-          <li>Anthropic: respostas do suporte com inteligência artificial;</li>
+          <li>Anthropic: respostas com inteligência artificial no suporte e no "Pergunte à IA";</li>
           <li>Autoridades fiscais: emissão de notas;</li>
           <li>Mercado Pago, Cielo, SumUp, Banco Inter e Sicredi: somente se a empresa ativar a integração;</li>
           <li>Meta (WhatsApp Business): somente se a empresa usar o envio de mensagens;</li>
