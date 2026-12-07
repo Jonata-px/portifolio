@@ -87,6 +87,7 @@ function App() {
           <Route path="/mestre-da-higienizacao/privacity/en" element={<MestreDaHigienizacaoPrivacity lang="en" />} />
           <Route path="/mestre-da-dedetizacao/privacity" element={<MestreDaDedetizacaoPrivacity lang="pt" />} />
           <Route path="/mestre-da-dedetizacao/privacity/en" element={<MestreDaDedetizacaoPrivacity lang="en" />} />
+          <Route path="/mestre-da-dedetizacao/privacity/:lang" element={<MestreDaDedetizacaoPrivacity />} />
           <Route path="/atualizar-app-android" element={<AppUpdatePage />} />
           <Route path="/publicar-app-android-ios" element={<AppPublishPage />} />
           <Route path="/solvy/privacidade" element={<SolvyPrivacidade />} />

@@ -1,4 +1,12 @@
-import { Link } from "react-router-dom";
+import { Link, useParams } from "react-router-dom";
+import PolicyDe from "./langs/de";
+import PolicyEs from "./langs/es";
+import PolicyFr from "./langs/fr";
+import PolicyId from "./langs/id";
+import PolicyIt from "./langs/it";
+import PolicyPl from "./langs/pl";
+import PolicyTr from "./langs/tr";
+import PolicyVi from "./langs/vi";
 import "./privacity.css";
 
 type Lang = "pt" | "en";
@@ -451,18 +459,37 @@ function En() {
   );
 }
 
-export default function MestreDaDedetizacaoPrivacity({ lang = "pt" }: { lang?: Lang }) {
+const OTHER: Record<string, { label: string; Policy: () => JSX.Element }> = {
+  de: { label: "Deutsch", Policy: PolicyDe },
+  es: { label: "Español", Policy: PolicyEs },
+  fr: { label: "Français", Policy: PolicyFr },
+  id: { label: "Bahasa Indonesia", Policy: PolicyId },
+  it: { label: "Italiano", Policy: PolicyIt },
+  pl: { label: "Polski", Policy: PolicyPl },
+  tr: { label: "Türkçe", Policy: PolicyTr },
+  vi: { label: "Tiếng Việt", Policy: PolicyVi },
+};
+
+export default function MestreDaDedetizacaoPrivacity({ lang }: { lang?: Lang }) {
+  const params = useParams();
+  const code = lang ?? params.lang ?? "pt";
+  const other = OTHER[code];
+  const base = "/mestre-da-dedetizacao/privacity";
   return (
     <section className="privacity">
       <div className="container">
         <p style={{ textAlign: "center" }}>
-          {lang === "pt" ? (
-            <Link to="/mestre-da-dedetizacao/privacity/en">English version</Link>
-          ) : (
-            <Link to="/mestre-da-dedetizacao/privacity">Versão em português</Link>
-          )}
+          <Link to={base}>Português</Link>
+          {" · "}
+          <Link to={`${base}/en`}>English</Link>
+          {Object.entries(OTHER).map(([c, o]) => (
+            <span key={c}>
+              {" · "}
+              <Link to={`${base}/${c}`}>{o.label}</Link>
+            </span>
+          ))}
         </p>
-        {lang === "pt" ? <Pt /> : <En />}
+        {other ? <other.Policy /> : code === "en" ? <En /> : <Pt />}
       </div>
     </section>
   );
