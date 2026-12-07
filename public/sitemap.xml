@@ -2031,5 +2031,26 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://jfcoder.com/apps/en-GB/solar/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jfcoder.com/apps/en/solar/" />
   </url>
+  <url>
+    <loc>https://jfcoder.com/kpify/</loc>
+    <lastmod>2026-12-07T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://jfcoder.com/kpify/privacidade</loc>
+    <lastmod>2026-12-07T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <url>
+    <loc>https://jfcoder.com/kpify/termos</loc>
+    <lastmod>2026-12-07T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
 </urlset>
 
