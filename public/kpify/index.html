@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kpify · Receita, usuários e estabilidade dos seus apps</title>
+<meta name="description" content="Kpify é o painel de bolso para quem publica apps: receita, usuários, estabilidade e avaliações em uma única tela no Android.">
+<link rel="canonical" href="https://jfcoder.com/kpify/">
+<link rel="icon" href="/kpify/icone.png">
+<meta property="og:title" content="Kpify">
+<meta property="og:description" content="Receita, usuários e estabilidade dos seus apps em uma única tela.">
+<meta property="og:image" content="https://jfcoder.com/kpify/icone.png">
+<style>
+  :root { --texto: #1f2430; --suave: #5b6172; --fundo: #f7f7fb; --cartao: #fff; --borda: #e5e5ef; --cor: #4338ca; }
+  @media (prefers-color-scheme: dark) {
+    :root { --texto: #eceefa; --suave: #a8adc2; --fundo: #11121a; --cartao: #1a1c27; --borda: #2b2e3d; --cor: #a5b4fc; }
+  }
+  * { box-sizing: border-box; }
+  body { font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--texto);
+         background: var(--fundo); margin: 0; }
+  main { max-width: 860px; margin: 0 auto; padding: 48px 20px 64px; }
+  header { text-align: center; }
+  header img { width: 96px; height: 96px; border-radius: 22px; }
+  h1 { font-size: 40px; line-height: 1.2; margin: 12px 0 4px; }
+  header p { font-size: 20px; color: var(--suave); margin: 0 auto; max-width: 560px; }
+  .selo { display: inline-block; margin-top: 16px; padding: 4px 14px; border: 1px solid var(--borda);
+          border-radius: 99px; font-size: 14px; color: var(--suave); }
+  h2 { font-size: 22px; margin: 48px 0 12px; }
+  .grade { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); }
+  .cartao { background: var(--cartao); border: 1px solid var(--borda); border-radius: 14px; padding: 18px; }
+  .cartao h3 { margin: 0 0 4px; font-size: 17px; color: var(--cor); }
+  .cartao p { margin: 0; color: var(--suave); }
+  a { color: var(--cor); }
+  footer { color: var(--suave); font-size: 14px; margin-top: 56px; border-top: 1px solid var(--borda); padding-top: 20px; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <img src="/kpify/icone.png" alt="Ícone do Kpify" width="96" height="96">
+  <h1>Kpify</h1>
+  <p>Receita, usuários, estabilidade e avaliações dos seus apps em uma única tela.</p>
+  <span class="selo">Para Android · em breve no Google Play</span>
+</header>
+
+<h2>O que o Kpify faz</h2>
+<p>O Kpify é o painel de bolso de quem publica aplicativos e sites. Em vez de abrir vários consoles, você acompanha no celular os números das suas próprias contas.</p>
+<div class="grade">
+  <div class="cartao"><h3>Receita</h3><p>AdMob, AdSense e vendas do Google Play, por dia e por período, com valores convertidos para real.</p></div>
+  <div class="cartao"><h3>Usuários</h3><p>Usuários ativos, novos usuários e sessões do Google Analytics, também por país.</p></div>
+  <div class="cartao"><h3>Estabilidade</h3><p>Taxas de falhas e de travamentos do Play Vitals, com os principais problemas.</p></div>
+  <div class="cartao"><h3>Avaliações</h3><p>As avaliações do Google Play em um só lugar, com resposta pelo app, sempre depois da sua confirmação.</p></div>
+  <div class="cartao"><h3>Alertas e widget</h3><p>Resumo diário, avisos por notificação e um widget de receita na tela inicial.</p></div>
+  <div class="cartao"><h3>Outras fontes</h3><p>Se quiser, conecte a Microsoft Store e serviços de anúncios, assinaturas, atribuição e estabilidade.</p></div>
+</div>
+
+<h2>Como o Kpify usa os dados da sua Conta do Google</h2>
+<p>Você entra com o Google e autoriza uma fonte por vez. Cada permissão serve apenas para mostrar os seus dados dentro do app:</p>
+<ul>
+  <li><strong>AdMob e AdSense:</strong> ler os relatórios de receita.</li>
+  <li><strong>Google Analytics:</strong> ler usuários e sessões das propriedades que você escolher.</li>
+  <li><strong>Google Play:</strong> ler estabilidade e avaliações e, com a sua confirmação, publicar uma resposta.</li>
+  <li><strong>Relatórios do Play, BigQuery e Google Ads (opcionais):</strong> ler vendas e instalações, dados do Crashlytics e gastos com campanhas.</li>
+</ul>
+<p>Os dados ficam <strong>somente no seu aparelho</strong>: não há servidor próprio, anúncios nem rastreadores, e você pode apagar tudo a qualquer momento. O uso das informações recebidas das APIs do Google segue a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de Uso Limitado. Os detalhes estão na <a href="/kpify/privacidade">Política de Privacidade</a>.</p>
+
+<h2>Contato</h2>
+<p>Dúvidas e suporte: <a href="mailto:contato.jfcoder@gmail.com">contato.jfcoder@gmail.com</a>.</p>
+
+<footer>
+  Kpify é desenvolvido por <a href="https://jfcoder.com">JF Coder</a> e não é afiliado ao Google nem à Microsoft.<br>
+  <a href="/kpify/privacidade">Política de Privacidade</a> · <a href="/kpify/termos">Termos de Uso</a>
+</footer>
+</main>
+</body>
+</html>
