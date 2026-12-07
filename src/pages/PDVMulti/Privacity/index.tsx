@@ -186,6 +186,18 @@ export default function PDVMultiPrivacity() {
           a empresa que indicou e a indicada, para conceder os benefícios. As
           mensagens enviadas ao suporte ficam armazenadas para atendimento.
         </p>
+        <p>
+          O suporte pode usar inteligência artificial (Claude, da Anthropic)
+          para preparar ou enviar respostas. Nesse caso, o assunto e o texto
+          das mensagens do chamado são enviados à Anthropic, que pode
+          processá-los fora do Brasil, apenas para gerar a resposta. Os
+          arquivos e imagens anexados não são enviados, e a Anthropic não usa
+          essas mensagens para treinar seus modelos, conforme seus termos
+          comerciais. Respostas enviadas automaticamente são identificadas
+          como "Assistente virtual", e você pode pedir atendimento por uma
+          pessoa a qualquer momento. Evite escrever senhas ou dados de
+          terceiros no chamado.
+        </p>
 
         <h2>16. Permissões do aplicativo</h2>
         <p>O app pode solicitar as seguintes permissões, sempre relacionadas a uma função específica:</p>
@@ -213,6 +225,7 @@ export default function PDVMultiPrivacity() {
         <ul>
           <li>Google: Firebase (autenticação, banco de dados, armazenamento, notificações e funções), Analytics, AdMob, Maps e Google Play;</li>
           <li>Stripe: assinaturas fora da Google Play;</li>
+          <li>Anthropic: respostas do suporte com inteligência artificial;</li>
           <li>Autoridades fiscais: emissão de notas;</li>
           <li>Mercado Pago, Cielo, SumUp, Banco Inter e Sicredi: somente se a empresa ativar a integração;</li>
           <li>Meta (WhatsApp Business): somente se a empresa usar o envio de mensagens;</li>
@@ -263,7 +276,7 @@ export default function PDVMultiPrivacity() {
           para <strong>contato@jfcoder.com</strong>.
         </p>
 
-        <p>Esta política é válida a partir de 4 de novembro de 2026.</p>
+        <p>Esta política é válida a partir de 7 de dezembro de 2026.</p>
       </div>
     </section>
   );
