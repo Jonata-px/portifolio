@@ -18,6 +18,7 @@ import Solar from "./pages/AD/Solar";
 import KlokeVideoSincronizacao from "./pages/klokeVideo/Sincronizacao";
 import KlokeVideoAcessibilidade from "./pages/klokeVideo/Acessibilidade";
 import KlokeVideoUsoEspecial from "./pages/klokeVideo/UsoEspecial";
+import KpifyVideo from "./pages/KpifyVideo";
 import PDVPrivacity from "./pages/PDV/Privacity";
 import PDVOffline from "./pages/PDV";
 import PDVMultiPage from "./pages/PDVMulti";
@@ -64,6 +65,7 @@ function App() {
           <Route path="/kloke-video-acessibilidade" element={<KlokeVideoAcessibilidade />} />
           <Route path="/kloke-video-sincronizacao" element={<KlokeVideoSincronizacao />} />
           <Route path="/kloke-video-uso-especial" element={<KlokeVideoUsoEspecial />} />
+          <Route path="/kpify-video" element={<KpifyVideo />} />
           <Route path="/pdv" element={<PDVOffline />} />
           <Route path="/pdv/privacity" element={<PDVPrivacity />} />
           <Route path="/pdv-multi" element={<PDVMultiPage />} />
