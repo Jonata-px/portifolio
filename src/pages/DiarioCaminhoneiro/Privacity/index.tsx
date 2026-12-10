@@ -7,7 +7,7 @@ export default function DiarioCaminhoneiroPrivacity() {
         <h1>POLÍTICA DE PRIVACIDADE — Diário do Caminhoneiro</h1>
 
         <p>
-          <strong>Última atualização:</strong> 30 de outubro de 2026
+          <strong>Última atualização:</strong> 10 de dezembro de 2026
         </p>
 
         <p>
@@ -84,9 +84,43 @@ export default function DiarioCaminhoneiroPrivacity() {
           </a>
         </p>
 
+        <h2>3.2 Estatísticas de uso e relatórios de falhas (Firebase)</h2>
+        <p>
+          Para corrigir erros e entender quais partes do app são usadas, o app
+          usa o <strong>Firebase</strong>, do Google:
+        </p>
+        <ul>
+          <li>
+            <strong>Analytics:</strong> registra eventos de uso, como abrir o
+            app, ver a tela do Premium ou iniciar uma compra;
+          </li>
+          <li>
+            <strong>Crashlytics:</strong> registra falhas, com o tipo do erro, a
+            versão do app e do Android e o modelo do aparelho.
+          </li>
+        </ul>
+        <p>
+          Esses dados ficam associados a um identificador da instalação do app,
+          não a você, e o app <strong>não</strong> usa o identificador de
+          publicidade nem a personalização de anúncios nessa coleta. O app{" "}
+          <strong>não</strong> envia suas viagens, despesas, valores nem
+          qualquer dado que você lança. A coleta vale também para o plano
+          Premium.
+        </p>
+        <p>
+          Saiba mais em:{" "}
+          <a
+            href="https://firebase.google.com/support/privacy"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            https://firebase.google.com/support/privacy
+          </a>
+        </p>
+
         <h2>4. Premium (Google Play)</h2>
         <p>
-          O app oferece o plano Premium, por assinatura anual ou compra única,
+          O app oferece o plano Premium, por assinatura mensal ou anual,
           que remove os anúncios e libera recursos adicionais. A compra, a
           cobrança, a renovação e o cancelamento são feitos inteiramente pelo{" "}
           <strong>Google Play</strong>. O app não recebe nem armazena seus dados
@@ -110,7 +144,7 @@ export default function DiarioCaminhoneiroPrivacity() {
         </p>
         <p>
           No plano Premium não há anúncios nem o compartilhamento de dados
-          descrito na seção 3.
+          descrito nas seções 3 e 3.1 (a coleta da seção 3.2 continua).
         </p>
 
         <h2>5. Notificações e permissões</h2>
@@ -118,8 +152,8 @@ export default function DiarioCaminhoneiroPrivacity() {
           As notificações de lembretes (recebimentos e manutenções) são
           agendadas no próprio aparelho. O app pede a permissão de notificações
           apenas quando você cria um lembrete e você pode desativá-las nas
-          configurações do Android. O acesso à internet é usado somente para
-          anúncios e compras. O app só acessa arquivos quando você exporta ou
+          configurações do Android. O acesso à internet é usado para anúncios,
+          compras e estatísticas de uso e falhas. O app só acessa arquivos quando você exporta ou
           restaura um backup, pelo seletor do sistema.
         </p>
 
