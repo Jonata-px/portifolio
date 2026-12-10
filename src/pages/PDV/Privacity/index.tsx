@@ -1,7 +1,7 @@
 import "./privacity.css";
 
-const UPDATED = "20/10/2026";
-const UPDATED_EN = "October 20, 2026";
+const UPDATED = "10/12/2026";
+const UPDATED_EN = "December 10, 2026";
 
 export default function PDVPrivacity() {
   return (
@@ -59,13 +59,13 @@ export default function PDVPrivacity() {
             conta Google.
           </p>
           <p>
-            A assinatura ou compra Premium remove os anúncios.
+            A assinatura Premium (ou a compra vitalícia antiga) remove os anúncios.
           </p>
 
           <h2>4. Compras</h2>
           <p>
-            As compras Premium (mensal ou vitalícia) são processadas pelo Google
-            Play. Não recebemos os dados do seu cartão ou meio de pagamento. O
+            As assinaturas Premium (mensal ou anual) são processadas pelo Google
+            Play. O plano vitalício não é mais vendido, mas segue válido para quem já o comprou. Não recebemos os dados do seu cartão ou meio de pagamento. O
             aplicativo guarda localmente apenas o registro da compra para liberar
             o Premium.
           </p>
@@ -84,7 +84,50 @@ export default function PDVPrivacity() {
             </li>
           </ul>
 
-          <h2>6. Outros serviços usados</h2>
+          <h2>6. Análise de uso e relatórios de falhas (Firebase)</h2>
+          <p>
+            Para entender como o aplicativo é usado e corrigir erros, usamos o{" "}
+            <strong>Google Firebase Analytics</strong> e o{" "}
+            <strong>Firebase Crashlytics</strong>. Eles coletam dados técnicos e
+            de uso que <strong>não incluem</strong> clientes, produtos, vendas,
+            valores, fotos ou qualquer outro conteúdo que você registra:
+          </p>
+          <ul>
+            <li>
+              Eventos de uso, como abrir o aplicativo, telas acessadas e a
+              conclusão de uma venda (apenas o fato de ter ocorrido, sem valores
+              nem dados de clientes);
+            </li>
+            <li>Dados do aparelho: modelo, versão do Android, idioma e versão do app;</li>
+            <li>Localização aproximada (país ou região), obtida pelo endereço IP;</li>
+            <li>
+              Identificadores: um identificador da instalação gerado pelo
+              Firebase e, quando disponível, o identificador de publicidade;
+            </li>
+            <li>
+              Em caso de falha: o registro técnico do erro e o estado do app no
+              momento em que ocorreu.
+            </li>
+          </ul>
+          <p>
+            Esses dados servem apenas para medir o uso, melhorar o aplicativo e
+            corrigir falhas; não são vendidos nem usados para identificar você.
+            Nas regiões que exigem consentimento (Espaço Econômico Europeu, Reino
+            Unido e Suíça), a coleta só começa se você permitir no formulário de
+            consentimento, que pode ser revisto em Configurações. O tratamento é
+            feito pelo Google, conforme os{" "}
+            <a
+              href="https://firebase.google.com/support/privacy"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              termos de privacidade e segurança do Firebase
+            </a>
+            . Para pedir informações ou a exclusão dos dados da sua instalação,
+            escreva para o e-mail da seção 12.
+          </p>
+
+          <h2>7. Outros serviços usados</h2>
           <ul>
             <li>
               <strong>Busca de CEP (apenas no Brasil):</strong> o CEP digitado é
@@ -97,44 +140,55 @@ export default function PDVPrivacity() {
             </li>
             <li>
               <strong>Atualizações:</strong> o aplicativo pode consultar a loja
-              (Google Play) para avisar sobre uma nova versão.
+              (Google Play) para avisar sobre uma nova versão;
+            </li>
+            <li>
+              <strong>Cobrança por WhatsApp:</strong> ao tocar em cobrar, o
+              aplicativo abre o WhatsApp com a mensagem pronta; o envio é feito
+              por você;
+            </li>
+            <li>
+              <strong>Sugestões e problemas:</strong> o botão em Configurações
+              abre o site jfcoder.com/feedback no navegador, com o nome do app,
+              idioma, versão e sistema na URL; a mensagem só é enviada se você
+              preencher e enviar o formulário.
             </li>
           </ul>
 
-          <h2>7. Permissões</h2>
+          <h2>8. Permissões</h2>
           <ul>
             <li>Câmera: ler códigos de barras e fotografar produtos/logo (opcional);</li>
             <li>Fotos/arquivos: escolher logo, fotos de produtos e salvar PDFs e backups;</li>
             <li>Localização: marcar o endereço de um cliente no mapa (opcional);</li>
-            <li>Internet: anúncios, compras, mapas e os serviços da seção 6.</li>
+            <li>Internet: anúncios, compras, mapas e os serviços das seções 6 e 7.</li>
           </ul>
           <p>Nenhuma permissão é usada para coletar dados para nós.</p>
 
-          <h2>8. Crianças</h2>
+          <h2>9. Crianças</h2>
           <p>
             O aplicativo não é direcionado a menores de 13 anos (ou à idade
             equivalente exigida na sua região) e não coleta, de forma
             intencional, dados dessas pessoas.
           </p>
 
-          <h2>9. Seus direitos</h2>
+          <h2>10. Seus direitos</h2>
           <ul>
             <li>Você pode editar ou excluir qualquer informação dentro do aplicativo;</li>
             <li>Desinstalar o aplicativo apaga os dados armazenados no aparelho;</li>
             <li>
               Para dados tratados por terceiros (Google AdMob, Google Play,
-              Google Maps), use os controles da sua conta Google e as
+              Google Maps, Firebase), use os controles da sua conta Google e as
               configurações de anúncios do dispositivo.
             </li>
           </ul>
 
-          <h2>10. Alterações nesta política</h2>
+          <h2>11. Alterações nesta política</h2>
           <p>
             Esta política pode ser atualizada. A versão mais recente estará
             sempre nesta página.
           </p>
 
-          <h2>11. Contato</h2>
+          <h2>12. Contato</h2>
           <p>
             Dúvidas sobre privacidade: <strong>contato@jfcoder.com</strong>.
           </p>
@@ -185,11 +239,11 @@ export default function PDVPrivacity() {
             privacy settings. You can also limit ad personalization in your
             device or Google account settings.
           </p>
-          <p>A Premium subscription or purchase removes ads.</p>
+          <p>A Premium subscription (or the old lifetime purchase) removes ads.</p>
 
           <h2>4. Purchases</h2>
           <p>
-            Premium purchases (monthly or lifetime) are processed by Google Play.
+            Premium subscriptions (monthly or annual) are processed by Google Play. The lifetime plan is no longer sold but remains valid for those who already bought it.
             We do not receive your card or payment details. The app only stores
             the purchase record locally to unlock Premium.
           </p>
@@ -207,7 +261,50 @@ export default function PDVPrivacity() {
             </li>
           </ul>
 
-          <h2>6. Other services</h2>
+          <h2>6. Usage analytics and crash reports (Firebase)</h2>
+          <p>
+            To understand how the app is used and to fix errors, we use{" "}
+            <strong>Google Firebase Analytics</strong> and{" "}
+            <strong>Firebase Crashlytics</strong>. They collect technical and
+            usage data that <strong>does not include</strong> customers,
+            products, sales, amounts, photos or any other content you record:
+          </p>
+          <ul>
+            <li>
+              Usage events, such as opening the app, screens viewed and the
+              completion of a sale (only the fact that it happened, with no
+              amounts or customer data);
+            </li>
+            <li>Device data: model, Android version, language and app version;</li>
+            <li>Approximate location (country or region), derived from the IP address;</li>
+            <li>
+              Identifiers: an installation identifier generated by Firebase and,
+              when available, the advertising ID;
+            </li>
+            <li>
+              On a crash: the technical error log and the state of the app when
+              it happened.
+            </li>
+          </ul>
+          <p>
+            This data is used only to measure usage, improve the app and fix
+            crashes; it is not sold or used to identify you. In regions that
+            require consent (European Economic Area, United Kingdom and
+            Switzerland), collection only starts if you allow it in the consent
+            form, which you can review in Settings. Processing is done by
+            Google under the{" "}
+            <a
+              href="https://firebase.google.com/support/privacy"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Firebase privacy and security terms
+            </a>
+            . To request information or deletion of the data tied to your
+            installation, write to the email in section 12.
+          </p>
+
+          <h2>7. Other services</h2>
           <ul>
             <li>
               <strong>Postal code lookup (Brazil only):</strong> the postal code you
@@ -220,42 +317,52 @@ export default function PDVPrivacity() {
             </li>
             <li>
               <strong>Updates:</strong> the app may check the store (Google Play) to
-              notify you of a new version.
+              notify you of a new version;
+            </li>
+            <li>
+              <strong>WhatsApp billing:</strong> when you tap to charge, the app
+              opens WhatsApp with a ready message; you send it yourself;
+            </li>
+            <li>
+              <strong>Feedback:</strong> the button in Settings opens
+              jfcoder.com/feedback in the browser, with the app name, language,
+              version and system in the URL; a message is sent only if you fill
+              in and submit the form.
             </li>
           </ul>
 
-          <h2>7. Permissions</h2>
+          <h2>8. Permissions</h2>
           <ul>
             <li>Camera: scan barcodes and take product/logo photos (optional);</li>
             <li>Photos/files: pick a logo and product photos, save PDFs and backups;</li>
             <li>Location: mark a customer&apos;s address on the map (optional);</li>
-            <li>Internet: ads, purchases, maps and the services in section 6.</li>
+            <li>Internet: ads, purchases, maps and the services in sections 6 and 7.</li>
           </ul>
           <p>No permission is used to collect data for us.</p>
 
-          <h2>8. Children</h2>
+          <h2>9. Children</h2>
           <p>
             The app is not directed to children under 13 (or the equivalent age in
             your region) and does not knowingly collect their data.
           </p>
 
-          <h2>9. Your rights</h2>
+          <h2>10. Your rights</h2>
           <ul>
             <li>You can edit or delete any information inside the app;</li>
             <li>Uninstalling the app deletes the data stored on the device;</li>
             <li>
               For data handled by third parties (Google AdMob, Google Play, Google
-              Maps), use your Google account controls and your device ad settings.
+              Maps, Firebase), use your Google account controls and your device ad settings.
             </li>
           </ul>
 
-          <h2>10. Changes to this policy</h2>
+          <h2>11. Changes to this policy</h2>
           <p>
             This policy may be updated. The latest version will always be on this
             page.
           </p>
 
-          <h2>11. Contact</h2>
+          <h2>12. Contact</h2>
           <p>
             Privacy questions: <strong>contato@jfcoder.com</strong>.
           </p>
