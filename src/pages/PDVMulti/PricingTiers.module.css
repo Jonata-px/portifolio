@@ -1,6 +1,6 @@
 .grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    grid-template-columns: 1fr;
     gap: 1.25rem;
     align-items: stretch;
 }
@@ -103,4 +103,76 @@
     font-size: 0.85rem;
     color: #64748b;
     margin-top: 0.5rem;
+}
+
+/* Frase-guia acima dos cards: até quantas notas o Por uso compensa. */
+.guide {
+    text-align: center;
+    color: #e2e8f0;
+    font-size: 0.95rem;
+    margin: 0 auto 1.75rem;
+    max-width: 640px;
+}
+
+.emphasize {
+    color: #7dd3fc;
+    font-weight: 600;
+}
+
+.price {
+    display: flex;
+    align-items: baseline;
+    gap: 0.35rem;
+    font-size: 1.7rem;
+    font-weight: 800;
+    color: #f8fafc;
+}
+
+.pricePending {
+    color: #475569;
+}
+
+.suffix {
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: #94a3b8;
+}
+
+.priceNote {
+    margin-top: 0.25rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #7dd3fc;
+}
+
+.excluded {
+    color: #64748b;
+    text-decoration: line-through;
+}
+
+.itemIconOff {
+    color: #475569;
+    margin-top: 0.15rem;
+    flex-shrink: 0;
+}
+
+/* 5 planos: 3 + 2 (os dois Premium juntos na segunda linha). */
+@media (min-width: 560px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 860px) {
+    .grid {
+        grid-template-columns: repeat(6, 1fr);
+    }
+
+    .grid > * {
+        grid-column: span 2;
+    }
+
+    .grid > :nth-child(4) {
+        grid-column: 2 / span 2;
+    }
 }

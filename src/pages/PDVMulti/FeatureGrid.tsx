@@ -13,6 +13,9 @@ import {
   FaCalculator,
   FaPlayCircle,
   FaSearch,
+  FaUndoAlt,
+  FaWhatsapp,
+  FaBalanceScale,
 } from "react-icons/fa";
 import styles from "./FeatureGrid.module.css";
 
@@ -72,7 +75,7 @@ const content: Record<"pt" | "en", Feature[]> = {
     {
       icon: <FaCalculator />,
       title: "Acesso para o contador",
-      desc: "Perfil só de leitura com tela de Contabilidade: notas, formas de pagamento, itens com NCM/CFOP, compras e estoque, com exportação em CSV.",
+      desc: "Tela de Contabilidade com notas, formas de pagamento, itens com NCM/CFOP, compras e estoque, com exportação em CSV. Se o dono permitir, o contador também ajusta os dados fiscais dos produtos e da empresa.",
     },
     {
       icon: <FaSearch />,
@@ -83,6 +86,21 @@ const content: Record<"pt" | "en", Feature[]> = {
       icon: <FaPlayCircle />,
       title: "Vídeos de ajuda dentro do app",
       desc: "Tutoriais curtos em vídeo, com busca e categorias, na própria tela de Ajuda e Suporte: do primeiro caixa à nota fiscal.",
+    },
+    {
+      icon: <FaUndoAlt />,
+      title: "NF-e de devolução",
+      desc: "Cliente devolveu a mercadoria? Emita a NF-e de devolução referenciando a NFC-e da venda, direto pelo app.",
+    },
+    {
+      icon: <FaWhatsapp />,
+      title: "Cobrança do fiado pelo WhatsApp",
+      desc: "Mande ao cliente o saldo do fiado com o código Pix para pagar, em um toque, sem digitar nada.",
+    },
+    {
+      icon: <FaBalanceScale />,
+      title: "Pronto para a reforma tributária",
+      desc: "Os novos campos de IBS e CBS já estão no sistema, com avisos para quem é do Simples Nacional.",
     },
   ],
   en: [
@@ -134,7 +152,7 @@ const content: Record<"pt" | "en", Feature[]> = {
     {
       icon: <FaCalculator />,
       title: "Accountant access",
-      desc: "A read-only profile with an Accounting screen: invoices, payment methods, items with NCM/CFOP, purchases and stock, with CSV export.",
+      desc: "An Accounting screen with invoices, payment methods, items with NCM/CFOP, purchases and stock, with CSV export. If the owner allows it, the accountant can also fix the fiscal data of products and the company.",
     },
     {
       icon: <FaSearch />,
@@ -145,6 +163,21 @@ const content: Record<"pt" | "en", Feature[]> = {
       icon: <FaPlayCircle />,
       title: "Help videos inside the app",
       desc: "Short tutorial videos with search and categories right in the Help & Support screen: from your first register to the invoice.",
+    },
+    {
+      icon: <FaUndoAlt />,
+      title: "Return invoices (NF-e)",
+      desc: "A customer returned an item? Issue the return NF-e referencing the sale's NFC-e, straight from the app.",
+    },
+    {
+      icon: <FaWhatsapp />,
+      title: "Collect credit tabs on WhatsApp",
+      desc: "Send the customer their tab balance with a Pix code to pay, in one tap, without typing anything.",
+    },
+    {
+      icon: <FaBalanceScale />,
+      title: "Ready for Brazil's tax reform",
+      desc: "The new IBS and CBS fields are already in the system, with guidance for Simples Nacional businesses.",
     },
   ],
 };

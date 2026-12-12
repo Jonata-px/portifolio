@@ -488,3 +488,11 @@
     background: rgba(2, 6, 23, 0.05);
     color: #38bdf8;
 }
+
+/* Linha "Planos a partir de R$ ..." abaixo dos botões do topo. */
+.ctaPrice {
+    display: block;
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: #7dd3fc;
+}

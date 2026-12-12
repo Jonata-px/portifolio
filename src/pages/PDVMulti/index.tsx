@@ -29,6 +29,7 @@ import Faq, { faqContent } from "./Faq";
 import StickyDownloadBar from "./StickyDownloadBar";
 import ContactSection from "./ContactSection";
 import { useHelpVideos } from "./useHelpVideos";
+import { money, usePdvPlans } from "./pdvPlans";
 
 // Endpoint do Express na Firebase Cloud Function que redireciona para o instalador .exe
 // mais recente salvo no Firebase Storage (pdv/app/settings/latestVersion)
@@ -48,6 +49,7 @@ type TranslationKeys = {
   androidButton: string;
   exeButton: string;
   viewPlansButton: string;
+  fromPrice: (price: string) => string;
   badgePlatforms: string;
   badgeNfce: string;
   badgeRestaurant: string;
@@ -61,8 +63,6 @@ type TranslationKeys = {
   syncDesc: string;
   offlineTitle: string;
   offlineDesc: string;
-  whatsappTitle: string;
-  whatsappDesc: string;
   featuresTitle: string;
   featuresSubtitle: string;
   nfceTitle: string;
@@ -114,7 +114,7 @@ const translations: Record<"pt" | "en", TranslationKeys> = {
   pt: {
     title: "PDV Multi - Sistema de Vendas e Frente de Caixa para Equipes",
     metaDescription:
-      "PDV Multi é o software de frente de caixa perfeito para o seu negócio: controle de estoque, vendas em equipe em tempo real, emissão de NFC-e/NF-e e NFS-e, modo restaurante com mesas, cozinha, delivery e cardápio online, fiado e muito mais. Baixe grátis para Windows e Android.",
+      "PDV Multi é o software de frente de caixa perfeito para o seu negócio: controle de estoque, vendas em equipe em tempo real, emissão de NFC-e/NF-e e NFS-e, modo restaurante com mesas, cozinha, delivery e cardápio online, fiado e cobrança pelo WhatsApp. Para mercadinho, padaria, loja e restaurante. Teste grátis por 14 dias no Windows e no Android.",
     metaKeywords:
       "pdv multi, pdv windows, pdv android, frente de caixa, emitir nfce, nf-e, emitir nfs-e, nota fiscal de serviço, nfs-e nacional, prestador de serviço, mei, controle de vendas, sistema de estoque, sistema comercial, caixa de loja, sistema para restaurante, sistema para pizzaria, delivery, comanda, cardápio online, controle de mesas",
     heroSubtitle: "Venda rápido, controle o caixa e emita nota fiscal — no computador do balcão e no celular da equipe.",
@@ -125,6 +125,7 @@ const translations: Record<"pt" | "en", TranslationKeys> = {
     androidButton: "Disponível no Google Play",
     exeButton: "Baixar instalador (.exe)",
     viewPlansButton: "Ver planos",
+    fromPrice: (price) => `Planos a partir de ${price}/mês · 14 dias grátis`,
     badgePlatforms: "Windows + Android",
     badgeNfce: "NFC-e / NF-e / NFS-e",
     badgeRestaurant: "Restaurante + Delivery",
@@ -141,9 +142,6 @@ const translations: Record<"pt" | "en", TranslationKeys> = {
     offlineTitle: "📶 Banco de dados com suporte offline",
     offlineDesc:
       "Sua loja não pode parar. O PDV Multi grava todas as operações localmente. Se a internet cair, você continua vendendo e emitindo comprovantes normalmente; assim que a conexão voltar, tudo sincroniza sozinho.",
-    whatsappTitle: "💬 Notificações de venda via WhatsApp",
-    whatsappDesc:
-      "Aumente a confiança do seu cliente. Envie comprovantes de venda, detalhes de parcelas de fiado e recibos de pagamento diretamente no WhatsApp do cliente através de integrações automáticas do sistema.",
     featuresTitle: "Muito mais que um caixa registrador",
     featuresSubtitle:
       "Um sistema comercial completo: da venda no balcão à gestão da equipe, do estoque e da comissão de cada vendedor.",
@@ -200,7 +198,7 @@ const translations: Record<"pt" | "en", TranslationKeys> = {
     restaurantNote:
       "O modo restaurante é opcional e vem desligado: quem usa o PDV Multi como caixa de loja continua com a mesma tela de sempre.",
     pricingTitle: "Planos pra cada fase do seu negócio",
-    pricingSubtitle: "Comece grátis. Evolua quando precisar emitir nota fiscal.",
+    pricingSubtitle: "14 dias grátis com tudo liberado. Depois, escolha pelo seu volume de notas fiscais.",
     requirementsTitle: "💻 Requisitos do sistema",
     requirementsOS: "Sistema Operacional: Windows 10 ou Windows 11 (64 bits)",
     requirementsCPU: "Processador: Intel Core i3 / AMD Ryzen 3 ou superior",
@@ -220,7 +218,7 @@ const translations: Record<"pt" | "en", TranslationKeys> = {
   en: {
     title: "PDV Multi - Complete Real-Time Sales & POS System",
     metaDescription:
-      "PDV Multi is the perfect point of sale (POS) software for your business: real-time team sales, inventory control, fiscal invoices for products and services, restaurant mode with tables, kitchen, delivery and online menu, client credit tracking, and more. Download free for Windows and Android.",
+      "PDV Multi is the perfect point of sale (POS) software for your business: real-time team sales, inventory control, fiscal invoices for products and services, restaurant mode with tables, kitchen, delivery and online menu, client credit tracking and WhatsApp collection. Free 14-day trial on Windows and Android.",
     metaKeywords:
       "pdv multi, windows pos, android pos, point of sale, register control, inventory system, shop manager, cash register software, restaurant pos, pizzeria software, delivery management, online menu, table management",
     heroSubtitle: "Sell fast, control your register and issue invoices — on the counter's computer and the team's phone.",
@@ -231,6 +229,7 @@ const translations: Record<"pt" | "en", TranslationKeys> = {
     androidButton: "Get it on Google Play",
     exeButton: "Download installer (.exe)",
     viewPlansButton: "View plans",
+    fromPrice: (price) => `Plans from ${price}/month · 14 days free`,
     badgePlatforms: "Windows + Android",
     badgeNfce: "Fiscal invoices (goods + services)",
     badgeRestaurant: "Restaurant + Delivery",
@@ -247,9 +246,6 @@ const translations: Record<"pt" | "en", TranslationKeys> = {
     offlineTitle: "📶 Offline-capable database",
     offlineDesc:
       "Your business shouldn't stop when the internet does. PDV Multi stores operations locally so you can keep checking out clients and printing receipts. Once you go back online, everything syncs automatically.",
-    whatsappTitle: "💬 Automated WhatsApp sales notifications",
-    whatsappDesc:
-      "Build customer loyalty. Send sales receipts, customer credit installment details, and payment confirmations directly to your clients' WhatsApp using automatic system integrations.",
     featuresTitle: "Much more than a cash register",
     featuresSubtitle:
       "A complete commercial system: from the counter sale to team management, inventory, and per-salesperson commission.",
@@ -305,7 +301,7 @@ const translations: Record<"pt" | "en", TranslationKeys> = {
     restaurantNote:
       "Restaurant mode is optional and off by default: stores using PDV Multi as a regular register keep the same screen as always.",
     pricingTitle: "Plans for every stage of your business",
-    pricingSubtitle: "Start free. Upgrade when you need to issue fiscal invoices.",
+    pricingSubtitle: "14 free days with everything unlocked. Then pick a plan by how many fiscal invoices you issue.",
     requirementsTitle: "💻 System requirements",
     requirementsOS: "Operating System: Windows 10 or Windows 11 (64-bit)",
     requirementsCPU: "Processor: Intel Core i3 / AMD Ryzen 3 or higher",
@@ -340,6 +336,11 @@ export default function PDVMultiPage() {
       : "Hi Jonatã! I saw PDV Multi on your website and I have a question.";
   const { videos } = useHelpVideos();
   const promoVideo = videos.find((v) => v.promo && v.youtubeId) ?? videos.find((v) => v.youtubeId);
+  const plans = usePdvPlans();
+  // Menor mensalidade paga (Básico), para a linha de preço do topo e os dados
+  // estruturados; null até os preços do Stripe chegarem.
+  const fixedPrices = Object.values(plans.prices ?? {}).map((p) => p.fixed);
+  const cheapest = plans.prices?.basic_monthly?.fixed ?? null;
 
   return (
     <div className={styles.page}>
@@ -369,10 +370,17 @@ export default function PDVMultiPage() {
             inLanguage: lang === "pt" ? "pt-BR" : "en",
             featureList: t.restaurantItems.concat(t.nfseItems),
             offers: {
-              "@type": "Offer",
-              price: "0",
+              "@type": "AggregateOffer",
+              lowPrice: "0",
+              ...(fixedPrices.length > 0
+                ? { highPrice: (Math.max(...fixedPrices.map((p) => p.amount)) / 100).toFixed(2) }
+                : {}),
               priceCurrency: "BRL",
-              description: lang === "pt" ? "Teste grátis por 14 dias, sem cartão" : "Free 14-day trial, no card required",
+              offerCount: fixedPrices.length + 1,
+              description:
+                lang === "pt"
+                  ? "Teste grátis por 14 dias, sem cartão. Planos Básico, Por uso e Premium (mensal ou anual)."
+                  : "Free 14-day trial, no card required. Basic, Pay per use and Premium (monthly or yearly) plans.",
             },
           })}
         </script>
@@ -484,6 +492,9 @@ export default function PDVMultiPage() {
                 {t.exeButton}
               </a>
             </div>
+            {cheapest && (
+              <span className={styles.ctaPrice}>{t.fromPrice(money(cheapest.amount, cheapest.currency, lang))}</span>
+            )}
             <span className={styles.ctaNote}>{t.downloadNote}</span>
           </div>
 
@@ -528,14 +539,6 @@ export default function PDVMultiPage() {
             <motion.section className={styles.section} {...fadeUp} transition={{ ...fadeUp.transition, delay: 0.2 }}>
               <h2>{t.offlineTitle}</h2>
               <p>{t.offlineDesc}</p>
-            </motion.section>
-
-            <motion.section className={styles.section} {...fadeUp} transition={{ ...fadeUp.transition, delay: 0.3 }}>
-              <h2>
-                <FaWhatsapp style={{ display: "inline", marginRight: 4 }} />
-                {t.whatsappTitle}
-              </h2>
-              <p>{t.whatsappDesc}</p>
             </motion.section>
           </div>
 
@@ -624,7 +627,7 @@ export default function PDVMultiPage() {
             <h2 className={styles.groupTitle}>{t.pricingTitle}</h2>
             <p className={styles.groupSubtitle}>{t.pricingSubtitle}</p>
           </motion.div>
-          <PricingTiers lang={lang} />
+          <PricingTiers lang={lang} prices={plans.prices} limits={plans.limits} failed={plans.failed} />
 
           {/* Requisitos */}
           <motion.section className={styles.section} {...fadeUp}>

@@ -27,7 +27,27 @@ export const faqContent: Record<"pt" | "en", { q: string; a: string }[]> = {
     },
     {
       q: "Meu contador consegue acessar o sistema?",
-      a: "Sim. O dono convida o contador com um perfil somente leitura: ele não altera nada, mas vê a tela de Contabilidade com notas, formas de pagamento, itens com NCM/CFOP, compras e estoque, e exporta tudo em CSV.",
+      a: "Sim. O dono convida o contador pela tela de Equipe. Ele vê a tela de Contabilidade com notas, formas de pagamento, itens com NCM/CFOP, compras e estoque, e exporta tudo em CSV. Se o dono deixar ligado, ele também ajusta os dados fiscais dos produtos e da empresa; vendas, caixa e preços ele não altera.",
+    },
+    {
+      q: "Quanto custa o PDV Multi?",
+      a: "São 14 dias grátis com tudo liberado. Depois, há o Básico (vendas sem nota fiscal), o Por uso (mensalidade menor e um valor por nota emitida) e o Premium (notas ilimitadas, mensal ou anual). Os preços atualizados estão na seção Planos desta página.",
+    },
+    {
+      q: "Qual plano compensa para mim: Por uso ou Premium?",
+      a: "Depende de quantas notas você emite por mês. Quem emite poucas notas paga menos no Por uso; a partir de certo volume, o Premium sai mais barato. A seção Planos mostra até quantas notas o Por uso compensa, com os preços de hoje.",
+    },
+    {
+      q: "E se eu não assinar depois dos 14 dias?",
+      a: "No celular Android, o PDV Multi continua grátis, com anúncios e limites de produtos, vendas por mês e pessoas na equipe; assistir a um anúncio libera vendas e produtos extras. No Windows, é preciso uma assinatura para continuar usando. Nada é apagado.",
+    },
+    {
+      q: "Assinei pelo site. Funciona no celular e no computador?",
+      a: "Sim. A assinatura é da empresa, então vale no Windows e no Android, para toda a equipe. Basta entrar no app com o mesmo e-mail. Para trocar de cartão ou cancelar, use a opção Gerenciar assinatura na tela de planos do app.",
+    },
+    {
+      q: "Posso cancelar quando quiser?",
+      a: "Sim, sem multa. A assinatura continua valendo até o fim do período já pago. Quem assinou pelo Google Play cancela pela Play Store.",
     },
     {
       q: "O teste grátis pede cartão de crédito?",
@@ -65,7 +85,27 @@ export const faqContent: Record<"pt" | "en", { q: string; a: string }[]> = {
     },
     {
       q: "Can my accountant access the system?",
-      a: "Yes. The owner invites the accountant with a read-only profile: they can't change anything, but they see the Accounting screen with invoices, payment methods, items with NCM/CFOP, purchases and stock, and can export everything to CSV.",
+      a: "Yes. The owner invites the accountant from the Team screen. They see the Accounting screen with invoices, payment methods, items with NCM/CFOP, purchases and stock, and can export everything to CSV. If the owner leaves it on, they can also fix the fiscal data of products and the company; they can't change sales, the register or prices.",
+    },
+    {
+      q: "How much does PDV Multi cost?",
+      a: "You get 14 free days with everything unlocked. After that there's Basic (sales without fiscal invoices), Pay per use (a lower monthly fee plus a small amount per invoice) and Premium (unlimited invoices, monthly or yearly). Current prices are in the Plans section of this page.",
+    },
+    {
+      q: "Which plan is right for me: Pay per use or Premium?",
+      a: "It depends on how many invoices you issue a month. If you issue few, Pay per use costs less; above a certain volume, Premium is cheaper. The Plans section shows up to how many invoices Pay per use is worth it, at today's prices.",
+    },
+    {
+      q: "What if I don't subscribe after the 14 days?",
+      a: "On Android phones PDV Multi stays free, with ads and limits on products, monthly sales and team members; watching an ad unlocks extra sales and products. On Windows a subscription is needed to keep using it. Nothing is deleted.",
+    },
+    {
+      q: "I subscribed on the website. Does it work on my phone and computer?",
+      a: "Yes. The subscription belongs to the company, so it works on Windows and Android for the whole team. Just sign in to the app with the same email. To change your card or cancel, use Manage subscription on the app's plans screen.",
+    },
+    {
+      q: "Can I cancel anytime?",
+      a: "Yes, with no penalty. The subscription stays active until the end of the period you already paid for. If you subscribed through Google Play, cancel in the Play Store.",
     },
     {
       q: "Does the free trial require a credit card?",
