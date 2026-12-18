@@ -42,6 +42,25 @@ type FsValue = { stringValue?: string; integerValue?: string; doubleValue?: numb
 const str = (v?: FsValue) => v?.stringValue ?? "";
 const num = (v?: FsValue) => (v?.integerValue ? Number(v.integerValue) : (v?.doubleValue ?? 0));
 
+/**
+ * Vídeos antigos que continuam publicados na Ajuda do app (os novos, curto-08 a 14,
+ * ainda não foram enviados ao YouTube) mas não devem aparecer no site.
+ * Remover daqui quando os substitutos forem cadastrados e os antigos excluídos.
+ */
+const HIDDEN_ON_SITE = new Set([
+  "7Je1bTzAK8c", // acesso do contador
+  "ydXw7TIA6sc", // guia para o contador
+  "NDZ6_VmTBcI", // configurando a nota fiscal
+  "WObBHZy0ZKM", // emitindo a nota fiscal (NFC-e)
+  "ur45U5sanDQ", // impressora de cupom e gaveta
+  "OVDNPSVzgtI", // mesas e comandas
+  "fVJHJr9jhAs", // atender uma mesa
+  "a2xgvSxaCVQ", // app do garçom
+  "qKaO7cfN_ko", // cardápio, complementos e setores
+  "XShTWHdmcPM", // painel de pedidos e delivery
+  "2ym46y1cLdE", // entregadores
+]);
+
 const catIndex = (c: VideoCategory) => VIDEO_CATEGORIES.findIndex((x) => x.id === c);
 
 /**
@@ -83,7 +102,7 @@ export async function fetchHelpVideos(): Promise<HelpVideo[]> {
         promo: f.promo?.booleanValue === true,
       } satisfies HelpVideo;
     })
-    .filter((v) => v.youtubeId && v.title)
+    .filter((v) => v.youtubeId && v.title && !HIDDEN_ON_SITE.has(v.youtubeId))
     .sort((a, b) => catIndex(a.category) - catIndex(b.category) || a.order - b.order);
 }
 
