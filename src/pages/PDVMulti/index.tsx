@@ -28,6 +28,7 @@ import PricingTiers from "./PricingTiers";
 import Faq, { faqContent } from "./Faq";
 import StickyDownloadBar from "./StickyDownloadBar";
 import ContactSection from "./ContactSection";
+import LiveStats from "./LiveStats";
 import { useHelpVideos } from "./useHelpVideos";
 import { money, usePdvPlans } from "./pdvPlans";
 
@@ -507,6 +508,9 @@ export default function PDVMultiPage() {
             <HeroMockup />
           </motion.div>
         </section>
+
+        {/* Totais ao vivo (vendas e notas) */}
+        <LiveStats lang={lang} />
 
         {/* Para quem é */}
         <div className={styles.audience}>
