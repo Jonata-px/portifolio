@@ -50,7 +50,6 @@ type Copy = {
   ctaTitle: string;
   ctaDesc: string;
   ctaAndroid: string;
-  ctaWhatsapp: string;
   note: string;
 };
 
@@ -138,7 +137,6 @@ const content: Record<Lang, Copy> = {
     ctaDesc:
       "Em Configurações > Meu negócio > Tipo de negócio, escolha Prestador de serviços. É opcional: quem vende no balcão continua com a tela de sempre. Teste grátis por 14 dias, sem cartão.",
     ctaAndroid: "Instalar no celular",
-    ctaWhatsapp: "Falar sobre o meu serviço",
     note: "A NFS-e está em fase de testes (beta); veja os detalhes mais abaixo.",
   },
   en: {
@@ -224,7 +222,6 @@ const content: Record<Lang, Copy> = {
     ctaDesc:
       "Go to Settings > My business > Business type and choose Service provider. It's optional: stores selling at the counter keep the same screen as always. 14-day free trial, no card.",
     ctaAndroid: "Install on your phone",
-    ctaWhatsapp: "Talk about my business",
     note: "NFS-e is in testing (beta); see the details further below.",
   },
 };
@@ -328,15 +325,7 @@ function PhoneMock({ copy }: { copy: Copy["mock"] }) {
   );
 }
 
-export default function ServicesSection({
-  lang,
-  androidLink,
-  whatsappHref,
-}: {
-  lang: Lang;
-  androidLink: string;
-  whatsappHref: string;
-}) {
+export default function ServicesSection({ lang, androidLink }: { lang: Lang; androidLink: string }) {
   const c = content[lang];
   return (
     <section id="services" className={styles.wrap} aria-labelledby="services-title">
@@ -391,9 +380,6 @@ export default function ServicesSection({
         <div className={styles.ctaButtons}>
           <a href={androidLink} target="_blank" rel="noopener noreferrer" className={styles.ctaPrimary}>
             <FaAndroid /> {c.ctaAndroid}
-          </a>
-          <a href={whatsappHref} target="_blank" rel="noopener noreferrer" className={styles.ctaGhost}>
-            <FaWhatsapp /> {c.ctaWhatsapp}
           </a>
         </div>
       </motion.div>

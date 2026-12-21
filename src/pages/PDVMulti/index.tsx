@@ -587,7 +587,7 @@ export default function PDVMultiPage() {
           </motion.section>
 
           {/* Prestador de serviços: jornada, mockup e benefícios */}
-          <ServicesSection lang={lang} androidLink={ANDROID_LINK} whatsappHref={whatsappLink(waMsg)} />
+          <ServicesSection lang={lang} androidLink={ANDROID_LINK} />
 
           {/* NFS-e (prestadores de serviço) */}
           <motion.section className={`${styles.section} ${styles.sectionHighlight}`} {...fadeUp}>
