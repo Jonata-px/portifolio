@@ -29,6 +29,7 @@ import Faq, { faqContent } from "./Faq";
 import StickyDownloadBar from "./StickyDownloadBar";
 import ContactSection from "./ContactSection";
 import LiveStats from "./LiveStats";
+import ServicesSection, { servicesFeatureList } from "./ServicesSection";
 import { useHelpVideos } from "./useHelpVideos";
 import { money, usePdvPlans } from "./pdvPlans";
 
@@ -79,6 +80,7 @@ type TranslationKeys = {
   nfseNote: string;
   navFeatures: string;
   navRestaurant: string;
+  navServices: string;
   navPlans: string;
   navVideos: string;
   navFaq: string;
@@ -113,14 +115,14 @@ type TranslationKeys = {
 
 const translations: Record<"pt" | "en", TranslationKeys> = {
   pt: {
-    title: "PDV Multi - Sistema de Vendas e Frente de Caixa para Equipes",
+    title: "PDV Multi - Frente de Caixa, Orçamento e Ordem de Serviço para Equipes",
     metaDescription:
-      "PDV Multi é o software de frente de caixa perfeito para o seu negócio: controle de estoque, vendas em equipe em tempo real, emissão de NFC-e/NF-e e NFS-e, modo restaurante com mesas, cozinha, delivery e cardápio online, fiado e cobrança pelo WhatsApp. Para mercadinho, padaria, loja e restaurante. Teste grátis por 14 dias no Windows e no Android.",
+      "PDV Multi é o software de frente de caixa perfeito para o seu negócio: controle de estoque, vendas em equipe em tempo real, emissão de NFC-e/NF-e e NFS-e, modo restaurante com mesas, cozinha, delivery e cardápio online, modo prestador de serviços com orçamento em PDF, agenda da equipe e ordem de serviço com fotos e assinatura, fiado e cobrança pelo WhatsApp. Para mercadinho, padaria, loja, restaurante e prestador de serviço. Teste grátis por 14 dias no Windows e no Android.",
     metaKeywords:
-      "pdv multi, pdv windows, pdv android, frente de caixa, emitir nfce, nf-e, emitir nfs-e, nota fiscal de serviço, nfs-e nacional, prestador de serviço, mei, controle de vendas, sistema de estoque, sistema comercial, caixa de loja, sistema para restaurante, sistema para pizzaria, delivery, comanda, cardápio online, controle de mesas",
+      "pdv multi, pdv windows, pdv android, frente de caixa, emitir nfce, nf-e, emitir nfs-e, nota fiscal de serviço, nfs-e nacional, prestador de serviço, sistema para prestador de serviços, ordem de serviço, app de ordem de serviço, orçamento em pdf, agenda de técnicos, sistema para eletricista, sistema para assistência técnica, mei, controle de vendas, sistema de estoque, sistema comercial, caixa de loja, sistema para restaurante, sistema para pizzaria, delivery, comanda, cardápio online, controle de mesas",
     heroSubtitle: "Venda rápido, controle o caixa e emita nota fiscal — no computador do balcão e no celular da equipe.",
     heroDescription:
-      "O PDV Multi sincroniza em tempo real todos os caixas, vendas, produtos e clientes na nuvem, continua funcionando mesmo se a internet cair, e emite NFC-e/NF-e — e NFS-e pra quem presta serviço — direto do sistema. Com o modo restaurante, atende mesas, cozinha, delivery e cardápio online. Tudo em um único lugar — no computador do balcão e no celular da equipe — feito pra quem vende de verdade.",
+      "O PDV Multi sincroniza em tempo real todos os caixas, vendas, produtos e clientes na nuvem, continua funcionando mesmo se a internet cair, e emite NFC-e/NF-e — e NFS-e pra quem presta serviço — direto do sistema. Com o modo restaurante, atende mesas, cozinha, delivery e cardápio online; com o modo prestador, orça, agenda e controla a ordem de serviço da equipe. Tudo em um único lugar — no computador do balcão e no celular da equipe — feito pra quem vende de verdade.",
     downloadButton: "Baixar para Windows",
     downloadNote: "Disponível na Microsoft Store · Windows 10/11 (64 bits) · Teste grátis por 14 dias, sem cartão.",
     androidButton: "Disponível no Google Play",
@@ -170,6 +172,7 @@ const translations: Record<"pt" | "en", TranslationKeys> = {
       "Função em fase de testes (beta): em alguns casos a emissão pode falhar. Se acontecer, o app mostra o motivo na hora e você pode emitir pelo Emissor Nacional (gov.br/nfse).",
     navFeatures: "Recursos",
     navRestaurant: "Restaurante",
+    navServices: "Prestadores",
     navPlans: "Planos",
     navVideos: "Vídeos",
     navFaq: "Dúvidas",
@@ -217,14 +220,14 @@ const translations: Record<"pt" | "en", TranslationKeys> = {
       "Instale em minutos, cadastre seus produtos e faça a primeira venda ainda hoje. Sem cartão de crédito, sem compromisso — e com vídeos para te guiar em cada passo.",
   },
   en: {
-    title: "PDV Multi - Complete Real-Time Sales & POS System",
+    title: "PDV Multi - POS, Quotes and Work Orders for Teams",
     metaDescription:
-      "PDV Multi is the perfect point of sale (POS) software for your business: real-time team sales, inventory control, fiscal invoices for products and services, restaurant mode with tables, kitchen, delivery and online menu, client credit tracking and WhatsApp collection. Free 14-day trial on Windows and Android.",
+      "PDV Multi is the perfect point of sale (POS) software for your business: real-time team sales, inventory control, fiscal invoices for products and services, restaurant mode with tables, kitchen, delivery and online menu, service provider mode with PDF quotes, team schedule and work orders with photos and signature, client credit tracking and WhatsApp collection. Free 14-day trial on Windows and Android.",
     metaKeywords:
-      "pdv multi, windows pos, android pos, point of sale, register control, inventory system, shop manager, cash register software, restaurant pos, pizzeria software, delivery management, online menu, table management",
+      "pdv multi, windows pos, android pos, point of sale, register control, inventory system, shop manager, cash register software, restaurant pos, work order software, service business software, field service app, quote software, pizzeria software, delivery management, online menu, table management",
     heroSubtitle: "Sell fast, control your register and issue invoices — on the counter's computer and the team's phone.",
     heroDescription:
-      "PDV Multi syncs every register, sale, product, and customer to the cloud in real time, keeps working even when the internet doesn't, and issues fiscal invoices straight from the system. With restaurant mode it also handles tables, kitchen, delivery and an online menu. Everything in one place — on the counter's computer and the team's phone — built for people who actually sell.",
+      "PDV Multi syncs every register, sale, product, and customer to the cloud in real time, keeps working even when the internet doesn't, and issues fiscal invoices straight from the system. With restaurant mode it also handles tables, kitchen, delivery and an online menu; with service provider mode it quotes, schedules and tracks the team's work orders. Everything in one place — on the counter's computer and the team's phone — built for people who actually sell.",
     downloadButton: "Download for Windows",
     downloadNote: "Available on the Microsoft Store · Windows 10/11 (64-bit) · Free 14-day trial, no card required.",
     androidButton: "Get it on Google Play",
@@ -273,6 +276,7 @@ const translations: Record<"pt" | "en", TranslationKeys> = {
       "This feature is in testing (beta): in some cases issuing may fail. If it does, the app shows the reason right away and you can issue it on the National Issuer (gov.br/nfse).",
     navFeatures: "Features",
     navRestaurant: "Restaurant",
+    navServices: "Service providers",
     navPlans: "Plans",
     navVideos: "Videos",
     navFaq: "FAQ",
@@ -369,7 +373,7 @@ export default function PDVMultiPage() {
             url: `${SITE_BASE_URL}/pdv-multi`,
             downloadUrl: WINDOWS_LINK,
             inLanguage: lang === "pt" ? "pt-BR" : "en",
-            featureList: t.restaurantItems.concat(t.nfseItems),
+            featureList: servicesFeatureList(lang).concat(t.restaurantItems, t.nfseItems),
             offers: {
               "@type": "AggregateOffer",
               lowPrice: "0",
@@ -404,6 +408,7 @@ export default function PDVMultiPage() {
           <nav className={styles.nav} aria-label="Seções">
             <a href="#features">{t.navFeatures}</a>
             <a href="#restaurant">{t.navRestaurant}</a>
+            <a href="#services">{t.navServices}</a>
             <a href="#pricing">{t.navPlans}</a>
             <Link to="/pdv-multi/videos">{t.navVideos}</Link>
             <a href="#faq">{t.navFaq}</a>
@@ -580,6 +585,9 @@ export default function PDVMultiPage() {
             </ul>
             <p className={styles.betaNote}>{t.restaurantNote}</p>
           </motion.section>
+
+          {/* Prestador de serviços: jornada, mockup e benefícios */}
+          <ServicesSection lang={lang} androidLink={ANDROID_LINK} whatsappHref={whatsappLink(waMsg)} />
 
           {/* NFS-e (prestadores de serviço) */}
           <motion.section className={`${styles.section} ${styles.sectionHighlight}`} {...fadeUp}>

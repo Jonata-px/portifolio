@@ -22,6 +22,14 @@ export const faqContent: Record<"pt" | "en", { q: string; a: string }[]> = {
       a: "Sim, em fase de testes (beta). A NFS-e é emitida pelo Sistema Nacional NFS-e, o padrão nacional das prefeituras, direto da venda — com PDF oficial, XML e cancelamento pelo app. Funciona para MEI, Simples Nacional e demais regimes, inclusive serviços prestados em outra cidade, obras e eventos. Se a emissão falhar, o app mostra o motivo e você pode emitir pelo Emissor Nacional (gov.br/nfse).",
     },
     {
+      q: "O PDV Multi serve para prestador de serviços, com orçamento e ordem de serviço?",
+      a: "Sim. No modo Prestador de serviços você monta o orçamento em PDF (com sinal que entra no caixa), agenda o atendimento da equipe e acompanha a ordem de serviço com checklist, fotos, relato e assinatura do cliente. Depois cobra o restante pelo WhatsApp e emite a nota. Ative em Configurações > Meu negócio > Tipo de negócio.",
+    },
+    {
+      q: "Meu técnico consegue ver os valores e os clientes?",
+      a: "Não. O papel Técnico é para quem só executa o serviço: ele abre direto na agenda dele e vê apenas as ordens de serviço em que está escalado, sem valores, orçamentos, vendas, clientes ou itens. Quem atende no balcão ou faz orçamentos entra como Vendedor.",
+    },
+    {
       q: "O PDV Multi serve para restaurante, pizzaria e delivery?",
       a: "Sim. Ao ligar o modo restaurante, o app ganha mapa de mesas e comandas, perfis de garçom e cozinha, tela de cozinha com cronômetro, cardápio com complementos e pizza meio a meio, painel de delivery, app do entregador e cardápio online para o cliente pedir direto. É opcional: quem usa só como caixa de loja não vê nada disso.",
     },
@@ -78,6 +86,14 @@ export const faqContent: Record<"pt" | "en", { q: string; a: string }[]> = {
     {
       q: "I provide services. Does PDV Multi issue NFS-e (service invoices)?",
       a: "Yes, in testing (beta). The NFS-e is issued through the National NFS-e System, the nationwide standard used by municipalities, straight from the sale — with the official PDF, XML and cancellation in the app. It works for MEI, Simples Nacional and other tax regimes, including services performed in another city, construction work and events. If issuing fails, the app shows the reason and you can issue it on the National Issuer (gov.br/nfse).",
+    },
+    {
+      q: "Is PDV Multi suitable for service providers, with quotes and work orders?",
+      a: "Yes. In Service provider mode you build the quote as a PDF (with a deposit that goes to the register), schedule the team's jobs and follow the work order with checklist, photos, notes and the customer's signature. Then you charge the rest on WhatsApp and issue the invoice. Turn it on in Settings > My business > Business type.",
+    },
+    {
+      q: "Can my technician see prices and customers?",
+      a: "No. The Technician role is for people who only do the job: it opens straight on their own schedule and shows only the work orders they are assigned to, with no prices, quotes, sales, customers or items. Whoever works the counter or makes quotes joins as Salesperson.",
     },
     {
       q: "Is PDV Multi suitable for restaurants, pizzerias and delivery?",
