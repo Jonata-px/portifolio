@@ -39,10 +39,12 @@ export default function DiarioCaminhoneiroPrivacity() {
           escolheu e guarda uma cópia dela no aparelho.
         </p>
 
-        <h2>2. Backup e relatório em PDF</h2>
+        <h2>2. Backup, relatório em PDF e planilha</h2>
         <p>
-          Quando você escolhe <strong>Exportar backup</strong> ou{" "}
-          <strong>Exportar PDF</strong>, o app gera um arquivo e abre a tela de
+          Quando você escolhe <strong>Exportar backup</strong>,{" "}
+          <strong>Exportar PDF</strong> ou <strong>Exportar planilha</strong>{" "}
+          (distância e combustível por estado, para a declaração IFTA, nos EUA
+          e no Canadá), o app gera um arquivo e abre a tela de
           compartilhamento do Android. O destino (WhatsApp, e-mail, Google Drive
           etc.) é escolhido por você e segue a política de privacidade desse
           serviço. O desenvolvedor não tem acesso ao conteúdo desses arquivos.
@@ -159,8 +161,9 @@ export default function DiarioCaminhoneiroPrivacity() {
           agendadas no próprio aparelho. O app pede a permissão de notificações
           apenas quando você cria um lembrete e você pode desativá-las nas
           configurações do Android. O acesso à internet é usado para anúncios,
-          compras e estatísticas de uso e falhas. O app só acessa arquivos quando você exporta ou
-          restaura um backup, pelo seletor do sistema.
+          compras e estatísticas de uso e falhas. O app só acessa os arquivos e
+          as fotos que você escolhe: ao restaurar um backup ou anexar a foto de
+          um comprovante, pelo seletor do sistema ou pela câmera.
         </p>
 
         <h2>6. Crianças</h2>
