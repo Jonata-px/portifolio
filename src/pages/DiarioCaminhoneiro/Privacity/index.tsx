@@ -7,7 +7,7 @@ export default function DiarioCaminhoneiroPrivacity() {
         <h1>POLÍTICA DE PRIVACIDADE — Diário do Caminhoneiro</h1>
 
         <p>
-          <strong>Última atualização:</strong> 10 de dezembro de 2026
+          <strong>Última atualização:</strong> 28 de dezembro de 2026
         </p>
 
         <p>
@@ -23,8 +23,8 @@ export default function DiarioCaminhoneiroPrivacity() {
         <p>
           Viagens (origem, destino, valores e quilometragem), despesas,
           abastecimentos, caminhões (apelido, placa, modelo e odômetro), custos
-          fixos, itens de manutenção, categorias e preferências que você informa
-          no app ficam <strong>armazenados apenas no seu aparelho</strong>. O
+          fixos, itens de manutenção, categorias, fotos de comprovantes e
+          preferências que você informa no app ficam <strong>armazenados apenas no seu aparelho</strong>. O
           desenvolvedor não recebe esses dados, não os envia a nenhum servidor e
           não tem como acessá-los.
         </p>
@@ -32,6 +32,11 @@ export default function DiarioCaminhoneiroPrivacity() {
           Você pode apagar esses dados a qualquer momento excluindo os registros
           no app, limpando os dados do app nas configurações do Android ou
           desinstalando-o.
+        </p>
+        <p>
+          A câmera e a galeria só são abertas quando você toca para anexar a
+          foto de um comprovante. O app recebe apenas a foto que você tirou ou
+          escolheu e guarda uma cópia dela no aparelho.
         </p>
 
         <h2>2. Backup e relatório em PDF</h2>
@@ -44,7 +49,8 @@ export default function DiarioCaminhoneiroPrivacity() {
         </p>
         <p>
           O arquivo de backup <strong>não é criptografado</strong> e contém todo
-          o seu histórico. Guarde-o em um lugar seguro.
+          o seu histórico, inclusive as fotos dos comprovantes. Guarde-o em um
+          lugar seguro.
         </p>
 
         <h2>3. Anúncios (Google AdMob)</h2>
