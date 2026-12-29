@@ -71,7 +71,7 @@ function fallback(lang) {
 <h2>${esc(t.faq.title)}</h2>
 ${t.faq.items.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join("")}
 <nav aria-label="${esc(t.footer.languages)}">${LANGS.map((l) => `<a href="/rodou/${l}" hreflang="${content[l].htmlLang}">${esc(content[l].label)}</a>`).join(" · ")}</nav>
-<p><a href="/rodou/privacity">${esc(t.footer.privacy)}</a> · © JF Coder. ${esc(t.footer.rights)}</p>
+<p><a href="/rodou/privacity?lang=${lang}">${esc(t.footer.privacy)}</a> · © JF Coder. ${esc(t.footer.rights)}</p>
 </main>`;
 }
 

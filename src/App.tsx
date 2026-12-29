@@ -74,6 +74,7 @@ function App() {
           <Route path="/ilst/privacity" element={<IlstPrivacity />} />
           <Route path="/rodou" element={<RodouPage />} />
           <Route path="/rodou/privacity" element={<RodouPrivacity />} />
+          <Route path="/rodou/privacity/:lang" element={<RodouPrivacity />} />
           <Route path="/rodou/:lang" element={<RodouPage />} />
           <Route path="/diario-caminhoneiro" element={<DiarioCaminhoneiroPage />} />
           <Route path="/diario-caminhoneiro/privacity" element={<DiarioCaminhoneiroPrivacity />} />

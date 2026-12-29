@@ -448,9 +448,72 @@
 
   <url>
     <loc>https://jfcoder.com/rodou/privacity</loc>
-    <lastmod>2026-10-03T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-28T00:00:00+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
+  </url>
+
+  <url>
+    <loc>https://jfcoder.com/rodou/privacity?lang=en</loc>
+    <lastmod>2026-12-28T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <url>
+    <loc>https://jfcoder.com/rodou/privacity?lang=es</loc>
+    <lastmod>2026-12-28T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <url>
+    <loc>https://jfcoder.com/rodou/privacity?lang=fr</loc>
+    <lastmod>2026-12-28T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <url>
+    <loc>https://jfcoder.com/rodou/privacity?lang=de</loc>
+    <lastmod>2026-12-28T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <url>
+    <loc>https://jfcoder.com/rodou/privacity?lang=it</loc>
+    <lastmod>2026-12-28T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <url>
+    <loc>https://jfcoder.com/rodou/privacity?lang=tr</loc>
+    <lastmod>2026-12-28T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <url>
+    <loc>https://jfcoder.com/rodou/privacity?lang=pl</loc>
+    <lastmod>2026-12-28T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <url>
+    <loc>https://jfcoder.com/rodou/privacity?lang=id</loc>
+    <lastmod>2026-12-28T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <url>
+    <loc>https://jfcoder.com/rodou/privacity?lang=vi</loc>
+    <lastmod>2026-12-28T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
   </url>
 
   <url>

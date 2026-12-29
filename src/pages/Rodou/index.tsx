@@ -397,7 +397,7 @@ function RodouContent({ lang }: { lang: Lang }) {
               © {new Date().getFullYear()} <a href={SITE}>JF Coder</a>. {t.footer.rights}
             </p>
             <p className={styles.footerLinks}>
-              <Link to="/rodou/privacity">{t.footer.privacy}</Link>
+              <Link to={`/rodou/privacity?lang=${lang}`}>{t.footer.privacy}</Link>
               <a href={SITE}>{t.footer.portfolio}</a>
             </p>
           </div>
