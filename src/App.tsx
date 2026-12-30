@@ -25,6 +25,7 @@ import PDVMultiPrivacity from "./pages/PDVMulti/Privacity";
 import PDVMultiDeleteAccount from "./pages/PDVMulti/DeleteAccount";
 import PDVMultiVideos from "./pages/PDVMulti/Videos";
 import IlstPrivacity from "./pages/Ilst/Privacity";
+import IlstDeleteData from "./pages/Ilst/DeleteData";
 import IlstApp from "./pages/Ilst";
 import RodouPrivacity from "./pages/Rodou/Privacity";
 import RodouPage from "./pages/Rodou";
@@ -72,6 +73,7 @@ function App() {
           <Route path="/pdv-multi/excluir-conta" element={<PDVMultiDeleteAccount />} />
           <Route path="/ilst" element={<IlstApp />} />
           <Route path="/ilst/privacity" element={<IlstPrivacity />} />
+          <Route path="/ilst/excluir-dados" element={<IlstDeleteData />} />
           <Route path="/rodou" element={<RodouPage />} />
           <Route path="/rodou/privacity" element={<RodouPrivacity />} />
           <Route path="/rodou/privacity/:lang" element={<RodouPrivacity />} />
