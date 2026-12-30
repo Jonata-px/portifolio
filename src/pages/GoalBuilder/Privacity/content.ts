@@ -50,7 +50,7 @@ export const policies: Record<string, Policy> = {
       { title: "8. Security, retention and deletion", body: [
         "Data sent to Google by the services above is encrypted in transit and kept for as long as those services define.",
         "To delete your goals, remove them in the app, clear the app's data or uninstall it. Remember to delete any backup file you saved elsewhere.",
-        "To request the deletion of usage data, write to the email in section 11.",
+        "Usage data is not linked to your name or email, so we cannot locate the data of a specific person. To stop collection, uninstall the app. You can also reset or delete the advertising ID in Android settings. If you have questions, write to the email in section 11.",
       ] },
       { title: "9. Children", body: ["The app is not directed at children under 13."] },
       { title: "10. Your rights and changes", body: ["Laws such as the GDPR and Brazil's LGPD give you the right to access, correct and erase personal data, and to complain to a data protection authority. This policy may be updated; the date at the top shows the latest version."] },
@@ -93,7 +93,7 @@ export const policies: Record<string, Policy> = {
       { title: "8. Segurança, retenção e exclusão", body: [
         "Os dados enviados ao Google pelos serviços acima são criptografados em trânsito e mantidos pelo prazo definido por esses serviços.",
         "Para excluir suas metas, apague-as no app, limpe os dados do app ou desinstale-o. Lembre-se de apagar os arquivos de backup que você salvou em outros lugares.",
-        "Para pedir a exclusão dos dados de uso, escreva para o e-mail da seção 11.",
+        "Os dados de uso não são ligados ao seu nome ou e-mail, por isso não conseguimos localizar os de uma pessoa específica. Para interromper a coleta, desinstale o app. Você também pode redefinir ou excluir o identificador de publicidade nas configurações do Android. Em caso de dúvida, escreva para o e-mail da seção 11.",
       ] },
       { title: "9. Crianças", body: ["O app não é direcionado a menores de 13 anos."] },
       { title: "10. Seus direitos e alterações", body: ["Leis como a LGPD e o GDPR dão direito de acesso, correção e exclusão de dados pessoais, e de reclamar à autoridade de proteção de dados. Esta política pode ser atualizada; a data no topo indica a versão mais recente."] },
@@ -136,7 +136,7 @@ export const policies: Record<string, Policy> = {
       { title: "8. Seguridad, conservación y eliminación", body: [
         "Los datos que los servicios anteriores envían a Google se cifran en tránsito y se conservan durante el plazo que definen esos servicios.",
         "Para eliminar tus metas, bórralas en la app, borra los datos de la app o desinstálala. Recuerda borrar las copias de seguridad que hayas guardado en otros lugares.",
-        "Para solicitar la eliminación de los datos de uso, escribe al correo de la sección 11.",
+        "Los datos de uso no están vinculados a tu nombre ni a tu correo, por lo que no podemos localizar los de una persona concreta. Para detener la recopilación, desinstala la app. También puedes restablecer o eliminar el identificador de publicidad en los ajustes de Android. Si tienes dudas, escribe al correo de la sección 11.",
       ] },
       { title: "9. Menores", body: ["La app no está dirigida a menores de 13 años."] },
       { title: "10. Tus derechos y cambios", body: ["Leyes como el RGPD y la LGPD de Brasil te dan derecho a acceder, corregir y eliminar tus datos personales, y a reclamar ante una autoridad de protección de datos. Esta política puede actualizarse; la fecha al inicio indica la versión más reciente."] },
