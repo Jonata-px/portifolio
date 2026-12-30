@@ -7,7 +7,7 @@ import "./privacity.css";
 const labels = rodou as unknown as Record<string, { label: string; htmlLang: string }>;
 
 /** **negrito** e [rótulo](endereço) do texto da política. */
-function Rich({ text }: { text: string }) {
+export function Rich({ text }: { text: string }) {
   return (
     <>
       {text.split(/(\*\*[^*]+\*\*|\[[^\]]+\]\([^)]+\))/).map((part, i) => {
