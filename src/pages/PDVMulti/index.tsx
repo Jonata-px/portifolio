@@ -30,6 +30,7 @@ import StickyDownloadBar from "./StickyDownloadBar";
 import ContactSection from "./ContactSection";
 import LiveStats from "./LiveStats";
 import ServicesSection, { servicesFeatureList } from "./ServicesSection";
+import NewsSection, { newsFeatureList } from "./NewsSection";
 import { useHelpVideos } from "./useHelpVideos";
 import { money, usePdvPlans } from "./pdvPlans";
 
@@ -79,6 +80,7 @@ type TranslationKeys = {
   nfseItems: string[];
   nfseNote: string;
   navFeatures: string;
+  navNews: string;
   navRestaurant: string;
   navServices: string;
   navPlans: string;
@@ -117,9 +119,9 @@ const translations: Record<"pt" | "en", TranslationKeys> = {
   pt: {
     title: "PDV Multi - Frente de Caixa, Orçamento e Ordem de Serviço para Equipes",
     metaDescription:
-      "PDV Multi é o software de frente de caixa perfeito para o seu negócio: controle de estoque, vendas em equipe em tempo real, emissão de NFC-e/NF-e e NFS-e, modo restaurante com mesas, cozinha, delivery e cardápio online, modo prestador de serviços com orçamento em PDF, agenda da equipe e ordem de serviço com fotos e assinatura, fiado e cobrança pelo WhatsApp. Para mercadinho, padaria, loja, restaurante e prestador de serviço. Teste grátis por 14 dias no Windows e no Android.",
+      "PDV Multi é o software de frente de caixa perfeito para o seu negócio: controle de estoque, vendas em equipe em tempo real, emissão de NFC-e/NF-e e NFS-e, página da loja na internet, tamanhos e cores para loja de roupa, modo restaurante com mesas, cozinha, delivery e cardápio online, modo prestador de serviços com orçamento em PDF, agenda da equipe e ordem de serviço com fotos e assinatura, fiado e cobrança pelo WhatsApp. Para mercadinho, padaria, loja, restaurante e prestador de serviço. Teste grátis por 14 dias no Windows e no Android.",
     metaKeywords:
-      "pdv multi, pdv windows, pdv android, frente de caixa, emitir nfce, nf-e, emitir nfs-e, nota fiscal de serviço, nfs-e nacional, prestador de serviço, sistema para prestador de serviços, ordem de serviço, app de ordem de serviço, orçamento em pdf, agenda de técnicos, sistema para eletricista, sistema para assistência técnica, mei, controle de vendas, sistema de estoque, sistema comercial, caixa de loja, sistema para restaurante, sistema para pizzaria, delivery, comanda, cardápio online, controle de mesas",
+      "pdv multi, pdv windows, pdv android, frente de caixa, emitir nfce, nf-e, emitir nfs-e, nota fiscal de serviço, nfs-e nacional, prestador de serviço, sistema para prestador de serviços, ordem de serviço, app de ordem de serviço, orçamento em pdf, agenda de técnicos, sistema para eletricista, sistema para assistência técnica, mei, controle de vendas, sistema de estoque, sistema comercial, caixa de loja, sistema para restaurante, sistema para pizzaria, delivery, comanda, cardápio online, controle de mesas, sistema para loja de roupas, controle de tamanho e cor, catálogo online, página da loja na internet, vale-troca",
     heroSubtitle: "Venda rápido, controle o caixa e emita nota fiscal — no computador do balcão e no celular da equipe.",
     heroDescription:
       "O PDV Multi sincroniza em tempo real todos os caixas, vendas, produtos e clientes na nuvem, continua funcionando mesmo se a internet cair, e emite NFC-e/NF-e — e NFS-e pra quem presta serviço — direto do sistema. Com o modo restaurante, atende mesas, cozinha, delivery e cardápio online; com o modo prestador, orça, agenda e controla a ordem de serviço da equipe. Tudo em um único lugar — no computador do balcão e no celular da equipe — feito pra quem vende de verdade.",
@@ -171,6 +173,7 @@ const translations: Record<"pt" | "en", TranslationKeys> = {
     nfseNote:
       "Função em fase de testes (beta): em alguns casos a emissão pode falhar. Se acontecer, o app mostra o motivo na hora e você pode emitir pelo Emissor Nacional (gov.br/nfse).",
     navFeatures: "Recursos",
+    navNews: "Novidades",
     navRestaurant: "Restaurante",
     navServices: "Prestadores",
     navPlans: "Planos",
@@ -178,7 +181,7 @@ const translations: Record<"pt" | "en", TranslationKeys> = {
     navFaq: "Dúvidas",
     videosButton: "Assistir vídeos",
     audienceTitle: "Para quem é o PDV Multi",
-    audience: ["Mercados e mercearias", "Lojas e boutiques", "Padarias e confeitarias", "Restaurantes e lanchonetes", "Pizzarias e delivery", "Prestadores de serviço"],
+    audience: ["Mercados e mercearias", "Lojas de roupa e calçado", "Padarias e confeitarias", "Restaurantes e lanchonetes", "Pizzarias e delivery", "Prestadores de serviço"],
     videosTitle: "▶️ Veja o PDV Multi funcionando",
     videosDesc:
       "Não precisa de treinamento: são vídeos curtos, passo a passo, mostrando a tela do app de verdade. Assista antes de instalar ou use como guia para a sua equipe.",
@@ -275,6 +278,7 @@ const translations: Record<"pt" | "en", TranslationKeys> = {
     nfseNote:
       "This feature is in testing (beta): in some cases issuing may fail. If it does, the app shows the reason right away and you can issue it on the National Issuer (gov.br/nfse).",
     navFeatures: "Features",
+    navNews: "What's new",
     navRestaurant: "Restaurant",
     navServices: "Service providers",
     navPlans: "Plans",
@@ -282,7 +286,7 @@ const translations: Record<"pt" | "en", TranslationKeys> = {
     navFaq: "FAQ",
     videosButton: "Watch videos",
     audienceTitle: "Who PDV Multi is for",
-    audience: ["Grocery stores", "Shops and boutiques", "Bakeries", "Restaurants and snack bars", "Pizzerias and delivery", "Service providers"],
+    audience: ["Grocery stores", "Clothing and shoe stores", "Bakeries", "Restaurants and snack bars", "Pizzerias and delivery", "Service providers"],
     videosTitle: "▶️ See PDV Multi in action",
     videosDesc:
       "No training needed: short step-by-step videos showing the real app screen. Watch before installing or use them as a guide for your team (videos are in Portuguese).",
@@ -373,7 +377,7 @@ export default function PDVMultiPage() {
             url: `${SITE_BASE_URL}/pdv-multi`,
             downloadUrl: WINDOWS_LINK,
             inLanguage: lang === "pt" ? "pt-BR" : "en",
-            featureList: servicesFeatureList(lang).concat(t.restaurantItems, t.nfseItems),
+            featureList: newsFeatureList(lang).concat(servicesFeatureList(lang), t.restaurantItems, t.nfseItems),
             offers: {
               "@type": "AggregateOffer",
               lowPrice: "0",
@@ -406,6 +410,7 @@ export default function PDVMultiPage() {
         {/* Barra superior: navegação + idioma */}
         <div className={styles.topBar}>
           <nav className={styles.nav} aria-label="Seções">
+            <a href="#news">{t.navNews}</a>
             <a href="#features">{t.navFeatures}</a>
             <a href="#restaurant">{t.navRestaurant}</a>
             <a href="#services">{t.navServices}</a>
@@ -550,6 +555,9 @@ export default function PDVMultiPage() {
               <p>{t.offlineDesc}</p>
             </motion.section>
           </div>
+
+          {/* Novidades da versão atual */}
+          <NewsSection lang={lang} />
 
           {/* Grid de funcionalidades */}
           <motion.div id="features" {...fadeUp}>

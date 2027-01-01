@@ -34,6 +34,14 @@ export const faqContent: Record<"pt" | "en", { q: string; a: string }[]> = {
       a: "Sim. Ao ligar o modo restaurante, o app ganha mapa de mesas e comandas, perfis de garçom e cozinha, tela de cozinha com cronômetro, cardápio com complementos e pizza meio a meio, painel de delivery, app do entregador e cardápio online para o cliente pedir direto. É opcional: quem usa só como caixa de loja não vê nada disso.",
     },
     {
+      q: "O PDV Multi cria um site para a minha loja?",
+      a: "Ele cria uma página da loja com os itens que você já cadastrou, fotos, preços, horário e WhatsApp. Você escolhe o que aparece e se o cliente pede pela página, pelo WhatsApp ou só olha a vitrine. Se ligar a opção Aparecer no Google, a página pode entrar nas pesquisas; isso leva dias ou semanas e quem decide é o Google. Fica em Configurações > Meu negócio > Minha página.",
+    },
+    {
+      q: "Serve para loja de roupa e calçado?",
+      a: "Sim. Você cadastra o modelo uma vez, com os tamanhos e as cores, e o estoque de cada um é controlado separado. Na troca, a peça volta ao estoque e o valor vira um vale-troca para o cliente usar na hora ou depois.",
+    },
+    {
       q: "Meu contador consegue acessar o sistema?",
       a: "Sim. O dono convida o contador pela tela de Equipe. Ele vê a tela de Contabilidade com notas, formas de pagamento, itens com NCM/CFOP, compras e estoque, e exporta tudo em CSV. Se o dono deixar ligado, ele também ajusta os dados fiscais dos produtos e da empresa; vendas, caixa e preços ele não altera.",
     },
@@ -98,6 +106,14 @@ export const faqContent: Record<"pt" | "en", { q: string; a: string }[]> = {
     {
       q: "Is PDV Multi suitable for restaurants, pizzerias and delivery?",
       a: "Yes. With restaurant mode on, the app adds a table map and tabs, waiter and kitchen profiles, a kitchen screen with timers, a menu with modifiers and half-and-half pizza, a delivery board, a courier app and an online menu so customers can order directly. It's optional: stores that only use it as a register don't see any of it.",
+    },
+    {
+      q: "Does PDV Multi create a website for my store?",
+      a: "It creates a page for your store with the items you already have, photos, prices, opening hours and WhatsApp. You choose what shows up and whether customers order on the page, on WhatsApp or just browse. If you turn on the option to appear on Google, the page may show up in searches; it takes days or weeks and Google decides. Find it in Settings > My business > My page.",
+    },
+    {
+      q: "Does it work for clothing and shoe stores?",
+      a: "Yes. You add the model once, with its sizes and colors, and stock is tracked for each one. On an exchange, the item goes back to stock and its value becomes store credit the customer can use right away or later.",
     },
     {
       q: "Can my accountant access the system?",
